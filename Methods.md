@@ -23,7 +23,7 @@ HTS methylated fraction of genome.
 
 * [Draft Protocol](https://github.com/sr320/LabDocs/blob/master/protocols/BSseq-Nov-2015.md)
 
-# Population Genetic Approaches
+# Genome Independent Methylation Analyses
 
 ## MS-AFLP
 
