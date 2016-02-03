@@ -1,3 +1,8 @@
-# Crassostrea gigas DNA Methylation Genome Feature Tracks
+# Crassostrea gigas DNA Methylation
 
-<iframe src="https://widgets.figshare.com/articles/1456226/embed?show_title=1" width="568" height="351" frameborder="0"></iframe>
+* Genome Feature Tracks - [via Figshare] (https://figshare.com/articles/Compilation_of_DNA_Methylation_Genome_Feature_Tracks_Crassostrea_gigas_/1456226) -- [_description_](http://onsnetwork.org/halfshell/2015/06/22/first-steps-at-an-aggregated-view-of-all-dna-methylation-data/)
+* Genome Feature Tracks - [via UW server](http://owl.fish.washington.edu/halfshell/index.php?dir=2015-05-comgenbro)
+* tldr; igv session file `http://owl.fish.washington.edu/halfshell/2015-05-comgenbro/igv_session.xml`
+
+
+# Other species DNA Methylation
