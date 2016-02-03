@@ -1,6 +1,6 @@
 This page is intended to describe different approaches to examining epigenetic modifications.
 
-# General Whole Genome Methylation Level
+# Generic Whole Genome Methylation Level
 
 ## ELISA
 
