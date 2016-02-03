@@ -4,6 +4,6 @@ This is an attempt to aggregate resources and data on studies on mollusk epigene
 
 Please feel free to add or revise any content. 
 
-Please ask questions and start discussions using the [Issues feature](https://github.com/sr320/mollusk-epigenetics/issues).
+**Please ask questions and start discussions using the [Issues feature](https://github.com/sr320/mollusk-epigenetics/issues).**
 
  
