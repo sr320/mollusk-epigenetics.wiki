@@ -23,4 +23,10 @@ HTS methylated fraction of genome.
 
 # MBD-BS-Seq
 
-# 
+# Population Genetic Approaches
+
+## MS-AFLP
+
+## BsRADseq: screening DNA methylation in natural populations of non-model species - [Paper](http://onlinelibrary.wiley.com/doi/10.1111/mec.13550/full)
+
+## EpiRADseq: scalable analysis of genomewide patterns of methylation using next-generation sequencing - [Paper](http://onlinelibrary.wiley.com/doi/10.1111/2041-210X.12435/suppinfo) 
