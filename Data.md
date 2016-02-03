@@ -12,6 +12,6 @@
 
 # Crassostrea virginica DNA Methylation
 
-* Raw BS-Seq - Oil exposure [link to data](https://www.google.com/fusiontables/embedviz?viz=GVIZ&t=TABLE&q=select+col0%2C+col1%2C+col2%2C+col3%2C+col4%2C+col5%2C+col6%2C+col7%2C+col8%2C+col9%2C+col10%2C+col11%2C+col12+from+13IxnqIZ_2Xpz_HE-3YcnU_egASYz9ZlA0PYIDGLN+where+col2+%3D+'C_virginica'&containerId=googft-gviz-canvas)
+* Raw BS-Seq - Oil exposure Experiment [link to data](https://www.google.com/fusiontables/embedviz?viz=GVIZ&t=TABLE&q=select+col0%2C+col1%2C+col2%2C+col3%2C+col4%2C+col5%2C+col6%2C+col7%2C+col8%2C+col9%2C+col10%2C+col11%2C+col12+from+13IxnqIZ_2Xpz_HE-3YcnU_egASYz9ZlA0PYIDGLN+where+col2+%3D+'C_virginica'&containerId=googft-gviz-canvas)
 
 # Other species DNA Methylation
